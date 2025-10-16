@@ -165,9 +165,9 @@ json
 curl -X POST http://127.0.0.1:8000/api/trade/ \
   -H "Content-Type: application/json" \
   -d '{
-        "symbol": "FORUSDT",
+        "symbol": "FORMUSDT",
         "side": "buy",
-        "size": 1000,
+        "size": 100,
         "tp": 1.05,
         "sl": 0.93
       }'
