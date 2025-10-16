@@ -1,0 +1,4 @@
+django 
+djangorestframework 
+python-binance
+python-dotenv
